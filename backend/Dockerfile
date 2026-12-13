@@ -1,5 +1,5 @@
 # Pin uv, Python, and the base image digest for reproducible builds.
-FROM ghcr.io/astral-sh/uv:0.13.5-python3.12-trixie-slim@sha256:9b8477a5f2e2f96fa99eaecb7680c1c4c9f527926430f3b630bfb2c3641f8f20
+FROM ghcr.io/astral-sh/uv:0.13.15-python3.12-trixie-slim@sha256:aaa014c13a1440b307ca45e18a8e70258f3045b48ca5f54ad29b90bd83446eb2
 
 ENV UV_COMPILE_BYTECODE=1 \
     UV_LINK_MODE=copy \
